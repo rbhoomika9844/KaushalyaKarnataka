@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="18dp"
+    android:layout_marginBottom="16dp">
+
+    <TextView
+        android:id="@+id/tvRequestWorker"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Electrician"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#111827"/>
+
+    <TextView
+        android:id="@+id/tvRequestDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="12 June"
+        android:textColor="#4B5563"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/tvRequestTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="10 AM"
+        android:textColor="#4B5563"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvRequestAddress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bengaluru"
+        android:textColor="#4B5563"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvRequestStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pending"
+        android:textStyle="bold"
+        android:textColor="#EA580C"
+        android:layout_marginTop="12dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+
+        <Button
+            android:id="@+id/btnAccept"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="ACCEPT"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#059669"/>
+
+        <Button
+            android:id="@+id/btnReject"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="REJECT"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#DC2626"
+            android:layout_marginStart="12dp"/>
+    </LinearLayout>
+
+</LinearLayout>
